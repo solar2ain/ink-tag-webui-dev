@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; script-src-attr &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27; https:; object-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>InkTag manual</title></head><body><nav><a target="_blank" rel="noopener noreferrer" href="../index.html">InkTag WebUI</a></nav><main><h1 id="inktag-0223">InkTag 0.2.2.3</h1>
+<h2 id="新增功能">新增功能</h2>
+<ul>
+<li>WebUI 的图片页支持直接粘贴剪贴板图片。蓝牙和 NFC 传图均显示实际发送的数据量和速度。</li>
+<li>优化手机图片页的排版和预览。调整图片、抖动和颜色时更容易看到效果，暖色模式对三色、四色屏分别处理。</li>
+</ul>
+<h2 id="修复与改进">修复与改进</h2>
+<ul>
+<li>提升部分设备的蓝牙传图和图槽保存速度，WebUI 的传图进度显示也更流畅。兼容设备使用 0.2.2.3 固件时，WebUI 支持桌面和安卓 Chrome 多包传图，压缩图片也可加速。蓝牙和 NFC 的数据量统一以 KB 显示。设备连接后，WebUI 会等屏幕设置读完再开放传图。</li>
+<li>优化图库的保存、删除和清空操作，包括兼容设备通过 NFC 保存图片。低压保护继续生效。</li>
+<li>本地 WebUI 在系统支持时会显示蓝牙连接参数，方便排查连接问题。</li>
+<li>TLSR8359 可用更多空闲引脚配置屏幕和指示灯，WebUI 设置会显示引脚名称。修正 Nebular 420R 三色 SSD1683 屏在开机后等待首次刷新时的休眠流程。</li>
+<li>修复 DA14585 无线固件更新可能在最后一步失败的问题。</li>
+</ul>
+<h2 id="windows-烧录工具">Windows 烧录工具</h2>
+<ul>
+<li>改进 <code>flash.bat</code> 向导，可按编号选择串口或 J-Link 探针。烧录和回读进度更清楚，失败时可查看日志。</li>
+<li>对于提供 BIN 或 HEX 的板型，可直接选取固件文件，生成时也可使用默认保存位置和文件名。</li>
+<li>修复部分脚本找不到固件、找不到厂商工具或无法启动的问题。OM6626 所需的 J-Link 设备文件随包提供。各板型的烧录说明集中在对应固件目录的 README。</li>
+</ul>
+<h2 id="english">English</h2>
+<h3 id="features">Features</h3>
+<ul>
+<li>Paste clipboard images directly into the WebUI Image page. Bluetooth and NFC transfers show the actual amount of data sent and the transfer rate.</li>
+<li>The mobile Image page keeps the preview easier to see while adjusting the image, dithering and colors. Warm color processing adapts to three- and four-color displays.</li>
+</ul>
+<h3 id="fixes-and-improvements">Fixes and improvements</h3>
+<ul>
+<li>Speeds up Bluetooth image transfers and gallery saves on supported devices, with smoother progress in the WebUI. On compatible devices with firmware 0.2.2.3, WebUI supports multiple packets in flight in desktop and Android Chrome, including for compressed images. Bluetooth and NFC show the amount transferred in KB. After connecting, the WebUI waits for the screen settings before enabling image transfers.</li>
+<li>Improves saving, deleting and clearing images in the device gallery, including saving over NFC on supported devices. Low-voltage protection remains active.</li>
+<li>The local WebUI shows Bluetooth connection details when the system provides them, making connection issues easier to troubleshoot.</li>
+<li>TLSR8359 supports more available pins for the display and status LED, and the WebUI shows pin names in settings. Fixes the startup sleep sequence before the first refresh on the Nebular 420R with a three-color SSD1683 screen.</li>
+<li>Fixes a DA14585 issue that could cause wireless firmware updates to fail at the final step.</li>
+</ul>
+<h3 id="windows-flashing-tools">Windows flashing tools</h3>
+<ul>
+<li>The updated <code>flash.bat</code> wizard lets you select a serial port or J-Link probe by number. Writing and verification progress are easier to follow, and a log is available if flashing fails.</li>
+<li>On boards with BIN or HEX support, choose a firmware file directly or generate one using the default output path and name.</li>
+<li>Fixes scripts that could fail to find firmware, locate vendor tools or start flashing. The OM6626 package includes the J-Link device files it needs. Flashing instructions are in the README for each board's firmware.</li>
+</ul></main></body></html>
